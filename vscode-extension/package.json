@@ -1,0 +1,38 @@
+{
+  "name": "context-engine-collector",
+  "displayName": "Context Engine Collector",
+  "description": "Logs VS Code activity (file opens/saves, workspace) for the personal Context Engine.",
+  "version": "0.1.0",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": ["Other"],
+  "activationEvents": ["onStartupFinished"],
+  "main": "./out/extension.js",
+  "contributes": {
+    "configuration": {
+      "title": "Context Engine",
+      "properties": {
+        "contextEngine.jsonlPath": {
+          "type": "string",
+          "default": "",
+          "description": "Absolute path to the JSONL file events are appended to. Defaults to <repo>/data/vscode_events.jsonl if left blank and the workspace is the context-engine repo."
+        },
+        "contextEngine.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable activity logging."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/vscode": "^1.85.0",
+    "typescript": "^5.4.0"
+  }
+}

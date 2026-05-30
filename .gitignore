@@ -1,0 +1,39 @@
+# Data — the personal context database is private, never commit it
+data/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.jsonl
+
+# Local config (may contain machine-specific paths)
+config.toml
+
+# Backups created by the hook installer
+*.bak
+settings.json.bak*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / VS Code extension
+node_modules/
+vscode-extension/out/
+vscode-extension/*.vsix
+*.log
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
